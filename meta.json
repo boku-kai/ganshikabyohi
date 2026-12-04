@@ -1,0 +1,2485 @@
+{
+ "id": "w058",
+ "repo": "ganshikabyohi",
+ "repository": "https://github.com/boku-kai/ganshikabyohi",
+ "title": "顔氏家廟碑",
+ "writer": "顔真卿",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "books/npm-k000072",
+   "title": "顏氏家廟碑 一 冊 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000072_%E9%A1%8F%E6%B0%8F%E5%AE%B6%E5%BB%9F%E7%A2%91_%E4%B8%80_%E5%86%8A.pdf",
+   "credit": "顏氏家廟碑（一） 冊。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故帖000072 顏氏家廟碑 一 冊」から)",
+   "frames": [
+    {
+     "file": "books/npm-k000072/images/002.jpg",
+     "thumb": "books/npm-k000072/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      522,
+      1256,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/003.jpg",
+     "thumb": "books/npm-k000072/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      642,
+      682,
+      1240,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/004.jpg",
+     "thumb": "books/npm-k000072/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      530,
+      1244,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/005.jpg",
+     "thumb": "books/npm-k000072/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      626,
+      694,
+      1248,
+      2064
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/006.jpg",
+     "thumb": "books/npm-k000072/thumbs/006.jpg",
+     "page": "006.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      514,
+      1248,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/007.jpg",
+     "thumb": "books/npm-k000072/thumbs/007.jpg",
+     "page": "007.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      614,
+      670,
+      1260,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/008.jpg",
+     "thumb": "books/npm-k000072/thumbs/008.jpg",
+     "page": "008.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      502,
+      1236,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/009.jpg",
+     "thumb": "books/npm-k000072/thumbs/009.jpg",
+     "page": "009.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      614,
+      654,
+      1256,
+      2088
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/010.jpg",
+     "thumb": "books/npm-k000072/thumbs/010.jpg",
+     "page": "010.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      390,
+      506,
+      1244,
+      2056
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/011.jpg",
+     "thumb": "books/npm-k000072/thumbs/011.jpg",
+     "page": "011.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      610,
+      674,
+      1252,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/012.jpg",
+     "thumb": "books/npm-k000072/thumbs/012.jpg",
+     "page": "012.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      526,
+      1244,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/013.jpg",
+     "thumb": "books/npm-k000072/thumbs/013.jpg",
+     "page": "013.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      598,
+      674,
+      1256,
+      2076
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/014.jpg",
+     "thumb": "books/npm-k000072/thumbs/014.jpg",
+     "page": "014.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      530,
+      1260,
+      2028
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/015.jpg",
+     "thumb": "books/npm-k000072/thumbs/015.jpg",
+     "page": "015.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      602,
+      654,
+      1244,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/016.jpg",
+     "thumb": "books/npm-k000072/thumbs/016.jpg",
+     "page": "016.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      518,
+      1232,
+      2052
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/017.jpg",
+     "thumb": "books/npm-k000072/thumbs/017.jpg",
+     "page": "017.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      606,
+      638,
+      1240,
+      2088
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/018.jpg",
+     "thumb": "books/npm-k000072/thumbs/018.jpg",
+     "page": "018.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      530,
+      1236,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/019.jpg",
+     "thumb": "books/npm-k000072/thumbs/019.jpg",
+     "page": "019.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      594,
+      654,
+      1236,
+      2108
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/020.jpg",
+     "thumb": "books/npm-k000072/thumbs/020.jpg",
+     "page": "020.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      526,
+      1244,
+      2032
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/021.jpg",
+     "thumb": "books/npm-k000072/thumbs/021.jpg",
+     "page": "021.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      598,
+      646,
+      1224,
+      2092
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/022.jpg",
+     "thumb": "books/npm-k000072/thumbs/022.jpg",
+     "page": "022.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      390,
+      522,
+      1248,
+      2032
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/023.jpg",
+     "thumb": "books/npm-k000072/thumbs/023.jpg",
+     "page": "023.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      586,
+      642,
+      1248,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/024.jpg",
+     "thumb": "books/npm-k000072/thumbs/024.jpg",
+     "page": "024.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      518,
+      1248,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/025.jpg",
+     "thumb": "books/npm-k000072/thumbs/025.jpg",
+     "page": "025.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      578,
+      638,
+      1240,
+      2096
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/026.jpg",
+     "thumb": "books/npm-k000072/thumbs/026.jpg",
+     "page": "026.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      526,
+      1232,
+      2028
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/027.jpg",
+     "thumb": "books/npm-k000072/thumbs/027.jpg",
+     "page": "027.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      586,
+      682,
+      1224,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/028.jpg",
+     "thumb": "books/npm-k000072/thumbs/028.jpg",
+     "page": "028.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      518,
+      1232,
+      2032
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/029.jpg",
+     "thumb": "books/npm-k000072/thumbs/029.jpg",
+     "page": "029.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      606,
+      670,
+      1212,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/030.jpg",
+     "thumb": "books/npm-k000072/thumbs/030.jpg",
+     "page": "030.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      518,
+      1244,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/031.jpg",
+     "thumb": "books/npm-k000072/thumbs/031.jpg",
+     "page": "031.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      578,
+      662,
+      1240,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/032.jpg",
+     "thumb": "books/npm-k000072/thumbs/032.jpg",
+     "page": "032.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      514,
+      1240,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/033.jpg",
+     "thumb": "books/npm-k000072/thumbs/033.jpg",
+     "page": "033.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      546,
+      658,
+      1248,
+      2092
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/034.jpg",
+     "thumb": "books/npm-k000072/thumbs/034.jpg",
+     "page": "034.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      510,
+      1240,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/035.jpg",
+     "thumb": "books/npm-k000072/thumbs/035.jpg",
+     "page": "035.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      530,
+      678,
+      1236,
+      2104
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/036.jpg",
+     "thumb": "books/npm-k000072/thumbs/036.jpg",
+     "page": "036.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      518,
+      1228,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/037.jpg",
+     "thumb": "books/npm-k000072/thumbs/037.jpg",
+     "page": "037.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      510,
+      666,
+      1240,
+      2108
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/038.jpg",
+     "thumb": "books/npm-k000072/thumbs/038.jpg",
+     "page": "038.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      530,
+      1244,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/039.jpg",
+     "thumb": "books/npm-k000072/thumbs/039.jpg",
+     "page": "039.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      522,
+      650,
+      1240,
+      2108
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/040.jpg",
+     "thumb": "books/npm-k000072/thumbs/040.jpg",
+     "page": "040.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      506,
+      1232,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/041.jpg",
+     "thumb": "books/npm-k000072/thumbs/041.jpg",
+     "page": "041.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      478,
+      626,
+      1208,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/042.jpg",
+     "thumb": "books/npm-k000072/thumbs/042.jpg",
+     "page": "042.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      410,
+      542,
+      1248,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/043.jpg",
+     "thumb": "books/npm-k000072/thumbs/043.jpg",
+     "page": "043.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      438,
+      630,
+      1212,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/044.jpg",
+     "thumb": "books/npm-k000072/thumbs/044.jpg",
+     "page": "044.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      410,
+      546,
+      1252,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/045.jpg",
+     "thumb": "books/npm-k000072/thumbs/045.jpg",
+     "page": "045.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      638,
+      1220,
+      2064
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/046.jpg",
+     "thumb": "books/npm-k000072/thumbs/046.jpg",
+     "page": "046.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      410,
+      558,
+      1252,
+      2052
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/047.jpg",
+     "thumb": "books/npm-k000072/thumbs/047.jpg",
+     "page": "047.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      622,
+      1236,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/048.jpg",
+     "thumb": "books/npm-k000072/thumbs/048.jpg",
+     "page": "048.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      418,
+      570,
+      1248,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/049.jpg",
+     "thumb": "books/npm-k000072/thumbs/049.jpg",
+     "page": "049.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      442,
+      634,
+      1216,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/050.jpg",
+     "thumb": "books/npm-k000072/thumbs/050.jpg",
+     "page": "050.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      414,
+      542,
+      1240,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/051.jpg",
+     "thumb": "books/npm-k000072/thumbs/051.jpg",
+     "page": "051.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      582,
+      1212,
+      2100
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/052.jpg",
+     "thumb": "books/npm-k000072/thumbs/052.jpg",
+     "page": "052.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      590,
+      1228,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/053.jpg",
+     "thumb": "books/npm-k000072/thumbs/053.jpg",
+     "page": "053.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      622,
+      1228,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/054.jpg",
+     "thumb": "books/npm-k000072/thumbs/054.jpg",
+     "page": "054.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      582,
+      1264,
+      2032
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/055.jpg",
+     "thumb": "books/npm-k000072/thumbs/055.jpg",
+     "page": "055.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      630,
+      1216,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/056.jpg",
+     "thumb": "books/npm-k000072/thumbs/056.jpg",
+     "page": "056.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      406,
+      586,
+      1248,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/057.jpg",
+     "thumb": "books/npm-k000072/thumbs/057.jpg",
+     "page": "057.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      414,
+      618,
+      1212,
+      2088
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/058.jpg",
+     "thumb": "books/npm-k000072/thumbs/058.jpg",
+     "page": "058.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      406,
+      598,
+      1244,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/059.jpg",
+     "thumb": "books/npm-k000072/thumbs/059.jpg",
+     "page": "059.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      442,
+      670,
+      1244,
+      2064
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/060.jpg",
+     "thumb": "books/npm-k000072/thumbs/060.jpg",
+     "page": "060.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      558,
+      1252,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/061.jpg",
+     "thumb": "books/npm-k000072/thumbs/061.jpg",
+     "page": "061.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      646,
+      1236,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/062.jpg",
+     "thumb": "books/npm-k000072/thumbs/062.jpg",
+     "page": "062.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      394,
+      554,
+      1252,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/063.jpg",
+     "thumb": "books/npm-k000072/thumbs/063.jpg",
+     "page": "063.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      430,
+      638,
+      1216,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/064.jpg",
+     "thumb": "books/npm-k000072/thumbs/064.jpg",
+     "page": "064.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      406,
+      550,
+      1252,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/065.jpg",
+     "thumb": "books/npm-k000072/thumbs/065.jpg",
+     "page": "065.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      630,
+      1236,
+      2064
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/066.jpg",
+     "thumb": "books/npm-k000072/thumbs/066.jpg",
+     "page": "066.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      410,
+      494,
+      1252,
+      2052
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/067.jpg",
+     "thumb": "books/npm-k000072/thumbs/067.jpg",
+     "page": "067.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      454,
+      614,
+      1240,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/068.jpg",
+     "thumb": "books/npm-k000072/thumbs/068.jpg",
+     "page": "068.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      418,
+      514,
+      1252,
+      2076
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/069.jpg",
+     "thumb": "books/npm-k000072/thumbs/069.jpg",
+     "page": "069.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      470,
+      678,
+      1256,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/070.jpg",
+     "thumb": "books/npm-k000072/thumbs/070.jpg",
+     "page": "070.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      542,
+      1252,
+      2024
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/071.jpg",
+     "thumb": "books/npm-k000072/thumbs/071.jpg",
+     "page": "071.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      474,
+      682,
+      1260,
+      2032
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/072.jpg",
+     "thumb": "books/npm-k000072/thumbs/072.jpg",
+     "page": "072.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      474,
+      1252,
+      2116
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/073.jpg",
+     "thumb": "books/npm-k000072/thumbs/073.jpg",
+     "page": "073.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      482,
+      654,
+      1260,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/074.jpg",
+     "thumb": "books/npm-k000072/thumbs/074.jpg",
+     "page": "074.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      386,
+      494,
+      1276,
+      2092
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/075.jpg",
+     "thumb": "books/npm-k000072/thumbs/075.jpg",
+     "page": "075.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      514,
+      678,
+      1232,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/076.jpg",
+     "thumb": "books/npm-k000072/thumbs/076.jpg",
+     "page": "076.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      418,
+      690,
+      1240,
+      1916
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/077.jpg",
+     "thumb": "books/npm-k000072/thumbs/077.jpg",
+     "page": "077.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      522,
+      878,
+      1200,
+      1832
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/078.jpg",
+     "thumb": "books/npm-k000072/thumbs/078.jpg",
+     "page": "078.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      398,
+      662,
+      1252,
+      1960
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/079.jpg",
+     "thumb": "books/npm-k000072/thumbs/079.jpg",
+     "page": "079.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      554,
+      858,
+      1172,
+      1876
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/080.jpg",
+     "thumb": "books/npm-k000072/thumbs/080.jpg",
+     "page": "080.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      686,
+      1196,
+      1884
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/081.jpg",
+     "thumb": "books/npm-k000072/thumbs/081.jpg",
+     "page": "081.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      546,
+      874,
+      1188,
+      1832
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/082.jpg",
+     "thumb": "books/npm-k000072/thumbs/082.jpg",
+     "page": "082.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      498,
+      698,
+      1252,
+      1892
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/083.jpg",
+     "thumb": "books/npm-k000072/thumbs/083.jpg",
+     "page": "083.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      574,
+      858,
+      1104,
+      1852
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/084.jpg",
+     "thumb": "books/npm-k000072/thumbs/084.jpg",
+     "page": "084.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      454,
+      718,
+      1144,
+      1884
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/085.jpg",
+     "thumb": "books/npm-k000072/thumbs/085.jpg",
+     "page": "085.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      578,
+      866,
+      1136,
+      1860
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/086.jpg",
+     "thumb": "books/npm-k000072/thumbs/086.jpg",
+     "page": "086.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      486,
+      642,
+      1252,
+      1912
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/087.jpg",
+     "thumb": "books/npm-k000072/thumbs/087.jpg",
+     "page": "087.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      614,
+      902,
+      1064,
+      1816
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/088.jpg",
+     "thumb": "books/npm-k000072/thumbs/088.jpg",
+     "page": "088.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      482,
+      686,
+      1252,
+      1868
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/089.jpg",
+     "thumb": "books/npm-k000072/thumbs/089.jpg",
+     "page": "089.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      618,
+      878,
+      1084,
+      1836
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/090.jpg",
+     "thumb": "books/npm-k000072/thumbs/090.jpg",
+     "page": "090.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      462,
+      690,
+      1252,
+      1888
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/091.jpg",
+     "thumb": "books/npm-k000072/thumbs/091.jpg",
+     "page": "091.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      634,
+      894,
+      1060,
+      1828
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/092.jpg",
+     "thumb": "books/npm-k000072/thumbs/092.jpg",
+     "page": "092.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      386,
+      650,
+      1172,
+      1952
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/093.jpg",
+     "thumb": "books/npm-k000072/thumbs/093.jpg",
+     "page": "093.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      546,
+      834,
+      1196,
+      1864
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/094.jpg",
+     "thumb": "books/npm-k000072/thumbs/094.jpg",
+     "page": "094.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      418,
+      686,
+      1208,
+      1888
+     ]
+    },
+    {
+     "file": "books/npm-k000072/images/095.jpg",
+     "thumb": "books/npm-k000072/thumbs/095.jpg",
+     "page": "095.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      566,
+      882,
+      1156,
+      1852
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "books/npm-k000073",
+   "title": "顏氏家廟碑 二 冊 (國立故宮博物院)",
+   "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000073_%E9%A1%8F%E6%B0%8F%E5%AE%B6%E5%BB%9F%E7%A2%91_%E4%BA%8C_%E5%86%8A.pdf",
+   "credit": "顏氏家廟碑（二） 冊。國立故宮博物院，台北，CC BY 4.0 @ www.npm.gov.tw (Wikimedia Commons の PDF「NPM-故帖000073 顏氏家廟碑 二 冊」から)",
+   "frames": [
+    {
+     "file": "books/npm-k000073/images/002.jpg",
+     "thumb": "books/npm-k000073/thumbs/002.jpg",
+     "page": "002.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      410,
+      474,
+      1312,
+      2056
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/003.jpg",
+     "thumb": "books/npm-k000073/thumbs/003.jpg",
+     "page": "003.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      542,
+      598,
+      1288,
+      2092
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/004.jpg",
+     "thumb": "books/npm-k000073/thumbs/004.jpg",
+     "page": "004.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      402,
+      450,
+      1304,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/005.jpg",
+     "thumb": "books/npm-k000073/thumbs/005.jpg",
+     "page": "005.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      534,
+      578,
+      1260,
+      2104
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/006.jpg",
+     "thumb": "books/npm-k000073/thumbs/006.jpg",
+     "page": "006.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      406,
+      458,
+      1276,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/007.jpg",
+     "thumb": "books/npm-k000073/thumbs/007.jpg",
+     "page": "007.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      566,
+      574,
+      1252,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/008.jpg",
+     "thumb": "books/npm-k000073/thumbs/008.jpg",
+     "page": "008.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      414,
+      466,
+      1264,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/009.jpg",
+     "thumb": "books/npm-k000073/thumbs/009.jpg",
+     "page": "009.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      542,
+      578,
+      1256,
+      2100
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/010.jpg",
+     "thumb": "books/npm-k000073/thumbs/010.jpg",
+     "page": "010.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      418,
+      438,
+      1240,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/011.jpg",
+     "thumb": "books/npm-k000073/thumbs/011.jpg",
+     "page": "011.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      566,
+      566,
+      1232,
+      2108
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/012.jpg",
+     "thumb": "books/npm-k000073/thumbs/012.jpg",
+     "page": "012.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      414,
+      466,
+      1240,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/013.jpg",
+     "thumb": "books/npm-k000073/thumbs/013.jpg",
+     "page": "013.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      566,
+      590,
+      1208,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/014.jpg",
+     "thumb": "books/npm-k000073/thumbs/014.jpg",
+     "page": "014.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      462,
+      1232,
+      2056
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/015.jpg",
+     "thumb": "books/npm-k000073/thumbs/015.jpg",
+     "page": "015.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      538,
+      626,
+      1216,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/016.jpg",
+     "thumb": "books/npm-k000073/thumbs/016.jpg",
+     "page": "016.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      458,
+      1248,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/017.jpg",
+     "thumb": "books/npm-k000073/thumbs/017.jpg",
+     "page": "017.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      562,
+      618,
+      1188,
+      2112
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/018.jpg",
+     "thumb": "books/npm-k000073/thumbs/018.jpg",
+     "page": "018.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      466,
+      1220,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/019.jpg",
+     "thumb": "books/npm-k000073/thumbs/019.jpg",
+     "page": "019.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      574,
+      598,
+      1192,
+      2104
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/020.jpg",
+     "thumb": "books/npm-k000073/thumbs/020.jpg",
+     "page": "020.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      406,
+      458,
+      1244,
+      2052
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/021.jpg",
+     "thumb": "books/npm-k000073/thumbs/021.jpg",
+     "page": "021.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      494,
+      534,
+      1232,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/022.jpg",
+     "thumb": "books/npm-k000073/thumbs/022.jpg",
+     "page": "022.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      410,
+      450,
+      1252,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/023.jpg",
+     "thumb": "books/npm-k000073/thumbs/023.jpg",
+     "page": "023.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      462,
+      498,
+      1236,
+      2136
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/024.jpg",
+     "thumb": "books/npm-k000073/thumbs/024.jpg",
+     "page": "024.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      418,
+      490,
+      1252,
+      2020
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/025.jpg",
+     "thumb": "books/npm-k000073/thumbs/025.jpg",
+     "page": "025.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      462,
+      578,
+      1240,
+      2128
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/026.jpg",
+     "thumb": "books/npm-k000073/thumbs/026.jpg",
+     "page": "026.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      494,
+      1252,
+      2016
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/027.jpg",
+     "thumb": "books/npm-k000073/thumbs/027.jpg",
+     "page": "027.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      470,
+      610,
+      1232,
+      2088
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/028.jpg",
+     "thumb": "books/npm-k000073/thumbs/028.jpg",
+     "page": "028.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      470,
+      1252,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/029.jpg",
+     "thumb": "books/npm-k000073/thumbs/029.jpg",
+     "page": "029.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      466,
+      586,
+      1240,
+      2108
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/030.jpg",
+     "thumb": "books/npm-k000073/thumbs/030.jpg",
+     "page": "030.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      518,
+      1252,
+      2020
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/031.jpg",
+     "thumb": "books/npm-k000073/thumbs/031.jpg",
+     "page": "031.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      478,
+      630,
+      1248,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/032.jpg",
+     "thumb": "books/npm-k000073/thumbs/032.jpg",
+     "page": "032.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      482,
+      1252,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/033.jpg",
+     "thumb": "books/npm-k000073/thumbs/033.jpg",
+     "page": "033.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      474,
+      602,
+      1236,
+      2112
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/034.jpg",
+     "thumb": "books/npm-k000073/thumbs/034.jpg",
+     "page": "034.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      438,
+      510,
+      1252,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/035.jpg",
+     "thumb": "books/npm-k000073/thumbs/035.jpg",
+     "page": "035.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      494,
+      606,
+      1236,
+      2116
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/036.jpg",
+     "thumb": "books/npm-k000073/thumbs/036.jpg",
+     "page": "036.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      510,
+      1232,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/037.jpg",
+     "thumb": "books/npm-k000073/thumbs/037.jpg",
+     "page": "037.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      486,
+      606,
+      1236,
+      2116
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/038.jpg",
+     "thumb": "books/npm-k000073/thumbs/038.jpg",
+     "page": "038.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      442,
+      514,
+      1252,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/039.jpg",
+     "thumb": "books/npm-k000073/thumbs/039.jpg",
+     "page": "039.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      474,
+      594,
+      1236,
+      2128
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/040.jpg",
+     "thumb": "books/npm-k000073/thumbs/040.jpg",
+     "page": "040.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      522,
+      1252,
+      2032
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/041.jpg",
+     "thumb": "books/npm-k000073/thumbs/041.jpg",
+     "page": "041.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      482,
+      606,
+      1236,
+      2120
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/042.jpg",
+     "thumb": "books/npm-k000073/thumbs/042.jpg",
+     "page": "042.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      422,
+      514,
+      1252,
+      2024
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/043.jpg",
+     "thumb": "books/npm-k000073/thumbs/043.jpg",
+     "page": "043.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      482,
+      650,
+      1252,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/044.jpg",
+     "thumb": "books/npm-k000073/thumbs/044.jpg",
+     "page": "044.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      514,
+      1252,
+      2028
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/045.jpg",
+     "thumb": "books/npm-k000073/thumbs/045.jpg",
+     "page": "045.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      494,
+      642,
+      1240,
+      2120
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/046.jpg",
+     "thumb": "books/npm-k000073/thumbs/046.jpg",
+     "page": "046.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      446,
+      534,
+      1248,
+      2020
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/047.jpg",
+     "thumb": "books/npm-k000073/thumbs/047.jpg",
+     "page": "047.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      490,
+      642,
+      1232,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/048.jpg",
+     "thumb": "books/npm-k000073/thumbs/048.jpg",
+     "page": "048.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      534,
+      1252,
+      2024
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/049.jpg",
+     "thumb": "books/npm-k000073/thumbs/049.jpg",
+     "page": "049.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      494,
+      614,
+      1244,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/050.jpg",
+     "thumb": "books/npm-k000073/thumbs/050.jpg",
+     "page": "050.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      438,
+      510,
+      1252,
+      2028
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/051.jpg",
+     "thumb": "books/npm-k000073/thumbs/051.jpg",
+     "page": "051.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      514,
+      670,
+      1260,
+      2104
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/052.jpg",
+     "thumb": "books/npm-k000073/thumbs/052.jpg",
+     "page": "052.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      438,
+      534,
+      1252,
+      2020
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/053.jpg",
+     "thumb": "books/npm-k000073/thumbs/053.jpg",
+     "page": "053.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      550,
+      674,
+      1240,
+      2052
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/054.jpg",
+     "thumb": "books/npm-k000073/thumbs/054.jpg",
+     "page": "054.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      430,
+      498,
+      1252,
+      2052
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/055.jpg",
+     "thumb": "books/npm-k000073/thumbs/055.jpg",
+     "page": "055.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      550,
+      658,
+      1260,
+      2064
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/056.jpg",
+     "thumb": "books/npm-k000073/thumbs/056.jpg",
+     "page": "056.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      518,
+      1264,
+      2048
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/057.jpg",
+     "thumb": "books/npm-k000073/thumbs/057.jpg",
+     "page": "057.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      562,
+      670,
+      1256,
+      2068
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/058.jpg",
+     "thumb": "books/npm-k000073/thumbs/058.jpg",
+     "page": "058.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      514,
+      1256,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/059.jpg",
+     "thumb": "books/npm-k000073/thumbs/059.jpg",
+     "page": "059.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      546,
+      654,
+      1260,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/060.jpg",
+     "thumb": "books/npm-k000073/thumbs/060.jpg",
+     "page": "060.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      430,
+      534,
+      1272,
+      2084
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/061.jpg",
+     "thumb": "books/npm-k000073/thumbs/061.jpg",
+     "page": "061.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      558,
+      678,
+      1260,
+      2064
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/062.jpg",
+     "thumb": "books/npm-k000073/thumbs/062.jpg",
+     "page": "062.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      462,
+      594,
+      1252,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/063.jpg",
+     "thumb": "books/npm-k000073/thumbs/063.jpg",
+     "page": "063.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      562,
+      686,
+      1232,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/064.jpg",
+     "thumb": "books/npm-k000073/thumbs/064.jpg",
+     "page": "064.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      446,
+      550,
+      1204,
+      2036
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/065.jpg",
+     "thumb": "books/npm-k000073/thumbs/065.jpg",
+     "page": "065.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      554,
+      678,
+      1260,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/066.jpg",
+     "thumb": "books/npm-k000073/thumbs/066.jpg",
+     "page": "066.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      510,
+      1252,
+      2056
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/067.jpg",
+     "thumb": "books/npm-k000073/thumbs/067.jpg",
+     "page": "067.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      578,
+      658,
+      1260,
+      2104
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/068.jpg",
+     "thumb": "books/npm-k000073/thumbs/068.jpg",
+     "page": "068.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      434,
+      550,
+      1200,
+      2044
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/069.jpg",
+     "thumb": "books/npm-k000073/thumbs/069.jpg",
+     "page": "069.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      602,
+      698,
+      1232,
+      2040
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/070.jpg",
+     "thumb": "books/npm-k000073/thumbs/070.jpg",
+     "page": "070.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      442,
+      462,
+      1248,
+      2076
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/071.jpg",
+     "thumb": "books/npm-k000073/thumbs/071.jpg",
+     "page": "071.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      574,
+      678,
+      1260,
+      2060
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/072.jpg",
+     "thumb": "books/npm-k000073/thumbs/072.jpg",
+     "page": "072.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      446,
+      446,
+      1248,
+      2076
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/073.jpg",
+     "thumb": "books/npm-k000073/thumbs/073.jpg",
+     "page": "073.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      578,
+      670,
+      1260,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/074.jpg",
+     "thumb": "books/npm-k000073/thumbs/074.jpg",
+     "page": "074.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      426,
+      438,
+      1252,
+      2108
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/075.jpg",
+     "thumb": "books/npm-k000073/thumbs/075.jpg",
+     "page": "075.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      578,
+      662,
+      1260,
+      2080
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/076.jpg",
+     "thumb": "books/npm-k000073/thumbs/076.jpg",
+     "page": "076.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      438,
+      514,
+      1276,
+      2072
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/077.jpg",
+     "thumb": "books/npm-k000073/thumbs/077.jpg",
+     "page": "077.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      686,
+      738,
+      1160,
+      2016
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/078.jpg",
+     "thumb": "books/npm-k000073/thumbs/078.jpg",
+     "page": "078.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      466,
+      682,
+      1140,
+      1912
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/079.jpg",
+     "thumb": "books/npm-k000073/thumbs/079.jpg",
+     "page": "079.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      766,
+      886,
+      1084,
+      1860
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/080.jpg",
+     "thumb": "books/npm-k000073/thumbs/080.jpg",
+     "page": "080.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      470,
+      662,
+      1252,
+      1920
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/081.jpg",
+     "thumb": "books/npm-k000073/thumbs/081.jpg",
+     "page": "081.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      718,
+      878,
+      1120,
+      1880
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/082.jpg",
+     "thumb": "books/npm-k000073/thumbs/082.jpg",
+     "page": "082.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      478,
+      710,
+      1148,
+      1876
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/083.jpg",
+     "thumb": "books/npm-k000073/thumbs/083.jpg",
+     "page": "083.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      734,
+      914,
+      1108,
+      1840
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/084.jpg",
+     "thumb": "books/npm-k000073/thumbs/084.jpg",
+     "page": "084.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      486,
+      702,
+      1252,
+      1880
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/085.jpg",
+     "thumb": "books/npm-k000073/thumbs/085.jpg",
+     "page": "085.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      770,
+      906,
+      1072,
+      1848
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/086.jpg",
+     "thumb": "books/npm-k000073/thumbs/086.jpg",
+     "page": "086.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      478,
+      694,
+      1124,
+      1884
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/087.jpg",
+     "thumb": "books/npm-k000073/thumbs/087.jpg",
+     "page": "087.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      742,
+      898,
+      1100,
+      1848
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/088.jpg",
+     "thumb": "books/npm-k000073/thumbs/088.jpg",
+     "page": "088.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      478,
+      654,
+      1164,
+      1920
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/089.jpg",
+     "thumb": "books/npm-k000073/thumbs/089.jpg",
+     "page": "089.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      686,
+      878,
+      1168,
+      1856
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/090.jpg",
+     "thumb": "books/npm-k000073/thumbs/090.jpg",
+     "page": "090.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      502,
+      654,
+      1252,
+      1924
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/091.jpg",
+     "thumb": "books/npm-k000073/thumbs/091.jpg",
+     "page": "091.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      742,
+      870,
+      1112,
+      1880
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/092.jpg",
+     "thumb": "books/npm-k000073/thumbs/092.jpg",
+     "page": "092.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      482,
+      714,
+      1152,
+      1856
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/093.jpg",
+     "thumb": "books/npm-k000073/thumbs/093.jpg",
+     "page": "093.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      666,
+      922,
+      1184,
+      1824
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/094.jpg",
+     "thumb": "books/npm-k000073/thumbs/094.jpg",
+     "page": "094.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      490,
+      674,
+      1204,
+      1904
+     ]
+    },
+    {
+     "file": "books/npm-k000073/images/095.jpg",
+     "thumb": "books/npm-k000073/thumbs/095.jpg",
+     "page": "095.jpg",
+     "width": 2291,
+     "height": 3055,
+     "rect": [
+      646,
+      870,
+      1208,
+      1868
+     ]
+    }
+   ]
+  }
+ ],
+ "card": {
+  "file": "card.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000072_%E9%A1%8F%E6%B0%8F%E5%AE%B6%E5%BB%9F%E7%A2%91_%E4%B8%80_%E5%86%8A.pdf?page=2",
+  "license": "Public domain (国立故宮博物院 Open Data、CC BY 4.0 @ www.npm.gov.tw)",
+  "artist": "",
+  "credit": "Wikimedia Commons (国立故宮博物院の拓本、2 頁目)"
+ }
+}
