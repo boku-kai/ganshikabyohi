@@ -19,6 +19,14 @@
 
 作品の全体や一部を写した画像です (幅 500px まで)。出典: [Wikimedia Commons (国立故宮博物院の拓本、2 頁目)](https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000072_%E9%A1%8F%E6%B0%8F%E5%AE%B6%E5%BB%9F%E7%A2%91_%E4%B8%80_%E5%86%8A.pdf?page=2)、Public domain (国立故宮博物院 Open Data、CC BY 4.0 @ www.npm.gov.tw)。
 
+## 書誌 (catalog.json)
+
+作品の題・読み・別名 (aliases: 表記ゆれや通称。墨海の作品検索はこれでも探せます)・書家と書家の読み・書体・時代・国と、伝本や拓本の公開されているページへのリンク (witnesses) です。墨海の作品ページは、ここから書誌情報を出しています。誤りがあれば issue か pull request で知らせてください。
+
+## 書き下しと現代語訳 (kundoku.json)
+
+本文を段落ごとに分け、原文 (gen)・書き下し (kaki)・現代語訳 (yaku) を並べたものです。墨海で書いたもので、CC0 1.0 です。状態は「校正済み」です。誤りがあれば issue で知らせてください。
+
 - `meta.json` に、画像ごとの出典・作者・権利・元の画像の URL をまとめています。
 
 ## 権利

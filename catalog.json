@@ -1,0 +1,25 @@
+{
+ "id": "w058",
+ "title": "顔氏家廟碑",
+ "yomi": "がんしかびょうひ",
+ "aliases": [],
+ "writer": "顔真卿",
+ "writerYomi": "がんしんけい",
+ "script": "楷書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "顔氏家廟碑",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000072_%E9%A1%8F%E6%B0%8F%E5%AE%B6%E5%BB%9F%E7%A2%91_%E4%B8%80_%E5%86%8A.pdf",
+   "images": "2 冊・192 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
